@@ -57,38 +57,6 @@
     background: #5d302d;
 }
 
-.stats {
-    background-color: #292820;
-    padding: 35px 0;
-}
-
-.stats-grid {
-    display: grid;
-    gap: 20px;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-}
-
-.stats-grid div {
-    display: flex;
-    flex-direction: column;
-    border-left: 1px solid rgb(220 197 160 / 38%);
-    padding-left: 15px;
-}
-
-.stats-grid time {
-    color: #D1B17D;
-    font-family: 'Brygada 1918', serif;
-    font-size: 40px;
-    font-weight: 500;
-}
-
-.stats-grid span {
-    color: #C6B9A2;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 1.2px;
-}
-
 .history-cutout {
     padding: 100px 0;
 }
