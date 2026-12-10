@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Булатов Дмитрий Владимирович">
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="shortcut icon" href="assets/images/logo.png">
+    <title>Нижегородская стрелка</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__container container">
+            <a class="header__logo" href="index.html">
+                <img src="assets/images/logo.png" alt="Логотип сайта">
+                <div>
+                    <span>Стрелка времени</span>
+                </div>
+            </a>
+            <details class="menu">
+
+                <summary class="menu-button" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </summary>
+
+                <nav class="navigation">
+                    <a href="index.html">Главная</a>
+                    <a href="history.html">История</a>
+                    <a href="person.html">Архитекторы</a>
+                    <a href="gallery.html">Галерея</a>
+                    <a href="about.html" class="active">О проекте</a>
+                </nav>
+
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>О проекте</h1>
+                <p>«Стрелка времени» — учебный проект, объединяющий историческое исследование, веб-разработку и
+                    трёхмерную визуализацию архитектурного наследия Нижнего Новгорода.</p>
+            </div>
+        </section>
+
+        <section class="concept">
+            <div class="container">
+                <h2>Концепция и разработка</h2>
+                <div>
+                    <div class="concept_purpos">
+                        <p>Цель проекта: создать интерактивный сайт который знакомит посетителей с историей и
+                            архитектурой Нижегородской стрелки
+                        </p>
+                    </div>
+                    <div class="concept_stages">
+                        <h3>Ключевые этапы проекта:</h3>
+                        <ul>
+                            <li>
+                                <h4>Создание макета сайта</h4>
+                                <p>Создание полного дизайн макета сайта в программе Figma.</p>
+                            </li>
+                            <li>
+                                <h4>Вёрстка и наполнение материалами</h4>
+                                <p>Вёрстка основного сайта с использованием языка гипертекстовой разметки (HTML5) и
+                                    таблицы каскадных стилей (CSS3).</p>
+                            </li>
+                            <li>
+                                <h4>Разработка трёхмерной модели в программе Blender</h4>
+                                <p>Создание и анимирование модели собора.</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="concept_tech">
+                        <h3>Используемые технологии:</h3>
+                        <div class="tech_list">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Blender</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proejct-author container">
+            <h2>Автор проекта</h2>
+            <div class="about-author">
+                <div class="author-photo">
+                    <img src="assets/images/Ava.jpg" alt="Фото автора проекта">
+                </div>
+
+                <div class="author-info">
+                    <h3>Булатов Дмитрий</h3>
+                    <p>Студент направления "Информационные системы и технологии"</p>
+                    <p>Увлекаюсь веб-разработкой и 3D-моделированием.
+                        В этом проекте я постарался реализовать все свои навыки в вёрстке сайта, а так же смоделировать
+                        трёхмерные модели.
+                    </p>
+                    <dl class="author-meta">
+                        <div>
+                            <dt>Вуз:</dt>
+                            <dd>НГТУ им. Р. Е. Алексеева</dd>
+                        </div>
+                        <div>
+                            <dt>Группа:</dt>
+                            <dd>26-ИСТ-2</dd>
+                        </div>
+                        <div>
+                            <dt>Предмет:</dt>
+                            <dd>Основы-web-технологий</dd>
+                        </div>
+                        <div>
+                            <dt>Преподаватель:</dt>
+                            <dd>Александр Александрович Сытин</dd>
+                        </div>
+                    </dl>
+                    <div class="author-link">
+                        <a href="https://github.com/DmitryMotik" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://t.me/modellabOFF" target="_blank" rel="noopener noreferrer">Telegram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="feedback container">
+            <div>
+                <h2>Обратная связь</h2>
+                <p>Если хотите поделиться своим мнением по сайту, то можете написать через форму, что вас интересует.
+                </p>
+            </div>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="4bed35d5-4681-41ea-ad12-606b963055bd">
+                <div>
+                    <label for="userName">Ваше имя:</label>
+                    <input type="text" id="userName" name="name" placeholder="Иванов Иван Иванович">
+                </div>
+                <div>
+                    <label for="userEmail">Электронная почта:</label>
+                    <input type="email" id="userEmail" name="email" placeholder="name@example.com">
+                </div>
+                <div>
+                    <label for="topic">Тема сообщения:</label>
+                    <select name="topic" id="topic">
+                        <option value="Вопрос">Вопрос</option>
+                        <option value="Предложение по улучшению">Предложение по улчшению</option>
+                        <option value="Отзыв">Отзыв</option>
+                        <option value="Сотрудничество">Сотрудничество</option>
+                        <option value="Другое">Другое</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="userMessage">Сообщение:</label>
+                    <textarea id="userMessage" name="message" placeholder="Напишите ваще сообщение..."></textarea>
+                </div>
+                <button type="submit">Отправить</button>
+            </form>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.png" alt="Логотип сайта">
+                        <div>
+                            <span>Стрелка времени</span>
+                        </div>
+                    </div>
+                    <p>Учебный проект, посвященный истории
+                        мыса Стрелки, Новоярмарочному собору Александра Невского и выдающимся
+                        архитекторам Нижнего Новгорода.</p>
+                </div>
+
+                <nav>
+                    <h4>Разделы</h4>
+                    <ul>
+                        <li><a href="history.html">История</a></li>
+                        <li><a href="persons.html">Архитекторы</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="about.html">О проекте</a></li>
+                    </ul>
+                </nav>
+
+                <div>
+                    <h4>Контакты</h4>
+                    <p>ФИО: Булатов Дмитрий Владимирович <br>
+                        Группа: 26-ИСТ-2
+                    </p>
+                    <p>Почта: <a href="mailto:blatovd@list.ru">blatovd@list.ru</a></p>
+                    <p>Телефон: <a href="tel:+79867574873">+79867574873</a></p>
+                    <p>Tg: <a href="https://t.me/modellabOFF">@modellabOFF</a></p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <span>© 2026 Modellab. All Rights Reserved</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
