@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Булатов Дмитрий Владимирович">
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/index.css">
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script src="assets/js/index.js"></script>
+    <link rel="shortcut icon" href="assets/images/logo.png">
+    <title>Нижегородская стрелка</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__container container">
+            <a class="header__logo" href="index.html">
+                <img src="assets/images/logo.png" alt="Логотип сайта">
+                <div>
+                    <span>Стрелка времени</span>
+                </div>
+            </a>
+            <details class="menu">
+
+                <summary class="menu-button" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </summary>
+
+                <nav class="navigation">
+                    <a href="index.html" class="active">Главная</a>
+                    <a href="history.html">История</a>
+                    <a href="person.html">Архитекторы</a>
+                    <a href="gallery.html">Галерея</a>
+                    <a href="about.html">О проекте</a>
+                </nav>
+
+            </details>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Стрелка<br>
+                    времени</h1>
+                <p>Архитектурная история места, где Волга встречается с Окой.</p>
+                <a href="history.html">Начать путешествие</a>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="container stats-grid">
+                <div>
+                    <time datetime="1868">1868</time>
+                    <span>Закладка собора</span>
+                </div>
+                <div>
+                    <time datetime="1881">1881</time>
+                    <span>Освещение храма</span>
+                </div>
+                <div>
+                    <time datetime="1896">1896</time>
+                    <span>Всероссийская выставка</span>
+                </div>
+                <div>
+                    <time datetime="2022">1983</time>
+                    <span>Реставрация собора</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="history-cutout">
+            <div class="container history-cutout__grid">
+                <div class="history-cutout__foto">
+                    <img src="assets/images/Alexander-Nevsky_old.jpg" alt="Старое фото новоярморочного собора">
+                </div>
+                <div class="history-cutout__text">
+                    <h2>Архитектура<br>
+                        Рождённая историей</h2>
+                    <p>Стрелка - не просто точка на карте. Это пространство где
+                        соеденились торговые пути, инженерная мысль
+                        и архитектурные образы нескольких поколений.
+                    </p>
+                    <p>Здесь соседствуют величественный Новоярморочный собор и
+                        ажурные металические конструкции пакгаузов. Их истории помогают
+                        увидеть, как менялся Нижний Новгород и как архитектура сохраняет
+                        память о прошлом.
+                    </p>
+                    <a href="history.html">Узнать историю</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-place">
+            <div class="container">
+                <div class="map-place-grid">
+                    <div>
+                        <h2>География места</h2>
+                        <p>
+                            Стрелка образована слиянием Волги и Оки. Географическое
+                            положение определило её торговое значение и повлияло на
+                            архитектурную историю территории.
+                        </p>
+                        <a href="history.html">Узнать историю</a>
+                    </div>
+                    <div id="yandex-map" class="map-box"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.png" alt="Логотип сайта">
+                        <div>
+                            <span>Стрелка времени</span>
+                        </div>
+                    </div>
+                    <p>Учебный проект, посвященный истории
+                        мыса Стрелки, Новоярмарочному собору Александра Невского и выдающимся
+                        архитекторам Нижнего Новгорода.</p>
+                </div>
+
+                <nav>
+                    <h4>Разделы</h4>
+                    <ul>
+                        <li><a href="history.html">История</a></li>
+                        <li><a href="persons.html">Архитекторы</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="about.html">О проекте</a></li>
+                    </ul>
+                </nav>
+
+                <div>
+                    <h4>Контакты</h4>
+                    <p>ФИО: Булатов Дмитрий Владимирович <br>
+                        Группа: 26-ИСТ-2
+                    </p>
+                    <p>Почта: <a href="mailto:blatovd@list.ru">blatovd@list.ru</a></p>
+                    <p>Телефон: <a href="tel:+79867574873">+79867574873</a></p>
+                    <p>Tg: <a href="https://t.me/modellabOFF">@modellabOFF</a></p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <span>© 2026 Modellab. All Rights Reserved</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+::selection {
+    background-color: #783F3B;
+    color: #FFF8EA;
+}
+
+body {
+    font-family: 'Onest', sans-serif;
+    color: #292820;
+    font-weight: 400;
+    font-size: 16px;
+    background-color: #F2EADB;
+    line-height: 1.6;
+}
+
+section {
+    display: block;
+}
+
+.container {
+    width: min(1160px, calc(100% - 48px));
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header__logo img {
+    height: 65px;
+    width: auto;
+    margin: 15px 0;
+}
+
+.header__logo div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    line-height: 1.15;
+}
+
+.header__logo span {
+    font-family: 'Brygada 1918', serif;
+    letter-spacing: 0.02em;
+    font-size: 30px;
+    color: #655E53;
+    font-weight: 700;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navigation a {
+    color: #655E53;
+    font-family: 'Onest', sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 6px 14px;
+    border: 1px solid transparent;
+    border-radius: 40px;
+    transition: all 0.25s ease;
+}
+
+.navigation a.active {
+ color: #783f3b;
+ font-weight: 700;
+border-color: #783f3b;
+}
+
+.navigation a:hover {
+    background-color: rgba(41, 40, 32, 0.06);
+    color: #292820;
+}
+
+.footer {
+    padding: 55px 0 25px;
+    background-color: #292820;
+}
+
+.footer-grid {
+    display: grid;
+    gap: 40px;
+    grid-template-columns: 1.6fr 1fr 1fr;
+}
+
+.footer h4 {
+    font-size: 15px;
+    color: #E9DDC6;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer p,
+.footer a {
+    font-size: 13px;
+    color: #BCB09B;
+    max-width: 380px;
+}
+
+.footer__logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.footer__logo img {
+    height: 43px;
+    width: auto;
+}
+
+.footer__logo div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    line-height: 1.15;
+}
+
+.footer__logo span {
+    font-family: 'Brygada 1918', serif;
+    font-size: 20px;
+    color: #E9DDC6;
+    font-weight: 600;
+}
+
+.footer ul {
+    font-size: 13px;
+    color: #BCB09B;
+    list-style-type: none;  
+}
+
+.footer__bottom {
+    color: #BCB09B;;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    font-size: 14px;
+    opacity: .7;
+}

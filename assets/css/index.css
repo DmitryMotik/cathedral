@@ -1,0 +1,208 @@
+.hero {
+    display: flex;
+    align-items: end;
+    position: relative;
+    min-height: 670px;
+    min-height: 800px;
+}
+
+.hero::before {
+    content: '';
+    filter: sepia(.23) saturate(.82);
+    background:
+     linear-gradient(90deg, rgba(27, 25, 20, 0.85) 0%, rgba(27, 25, 20, 0.5) 50%, rgba(27, 25, 20, 0.08) 100%),
+     linear-gradient(0deg, rgba(27, 25, 20, 0.44) 0%, transparent 55%),
+     url(../images/hero-background-img.jpg) center 15% / cover no-repeat;
+    position: absolute;
+    inset: 0;
+}
+
+.hero-content {
+    position: relative;
+    margin: auto;
+}
+
+.hero-content h1 {
+    color: #f8f0df;
+    font-family: 'Brygada 1918', serif;
+    font-size: 100px;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 17px 0 22px;
+}
+
+.hero-content p {
+    color: #eee2cd;
+    font-size: 20px;
+    max-width: 470px;
+    margin-bottom: 16px;
+}
+
+.hero-content a {
+    display: inline-flex;
+    color: #fff8ea;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1.12px;
+    padding: 15px 22px;
+    border: 2px solid #783F3B;
+    background: #783F3B;
+    border-radius: 41px;
+    transition: transform 0.3s;
+}
+
+.hero-content a:hover {
+    transform: scale(0.95);
+    background: #5d302d;
+}
+
+.stats {
+    background-color: #292820;
+    padding: 35px 0;
+}
+
+.stats-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.stats-grid div {
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid rgb(220 197 160 / 38%);
+    padding-left: 15px;
+}
+
+.stats-grid time {
+    color: #D1B17D;
+    font-family: 'Brygada 1918', serif;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.stats-grid span {
+    color: #C6B9A2;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+.history-cutout {
+    padding: 100px 0;
+}
+
+.history-cutout__grid {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 70px;
+}
+
+.history-cutout__foto img {
+    width: 100%;
+    height: 530px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.history-cutout__text h2 {
+    font-family: 'Brygada 1918', serif;
+    font-weight: 600; 
+    font-size: 61px;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    margin-bottom: 18px;
+}
+
+.history-cutout__text p:nth-of-type(1) {
+    color: #292820;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.45;
+    margin-bottom: 20px;
+}
+
+.history-cutout__text p:nth-of-type(2) {
+    color: #70695D;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.45;
+    margin-bottom: 16px;
+}
+
+.history-cutout__grid a {
+    display: inline-block;
+    color: #292820;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    padding: 15px 22px;
+    text-transform: uppercase;
+    border: 1px solid #783F3B;
+    border-radius: 41px;
+    font-weight: 600;
+    transition: transform 0.3s;
+}
+
+.history-cutout__grid a:hover {
+    color: #fff8ea;
+    background: #783F3B;
+    transform: translateY(-2px)
+}
+
+.map-place {
+    background-color: #E9DFCC;
+    padding: 60px;
+}
+
+.map-box {
+    height: 500px;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.map-place-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+    align-items: center;
+}
+
+.map-place-grid h2 {
+    font-family: 'Brygada 1918', serif;
+    font-weight: 600; 
+    font-size: 61px;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    margin-bottom: 40px;
+}
+
+.map-place-grid p {
+    color: #70695D;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.45;
+    margin-bottom: 40px;
+}
+
+.map-place-grid a {
+    display: inline-block;
+    color: #292820;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    padding: 15px 22px;
+    text-transform: uppercase;
+    border: 1px solid #783F3B;
+    border-radius: 41px;
+    font-weight: 600;
+    transition: transform 0.3s;
+}
+
+.map-place-grid a:hover {
+    color: #fff8ea;
+    background: #783F3B;
+    transform: translateY(-2px)
+}
+

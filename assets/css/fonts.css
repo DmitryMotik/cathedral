@@ -1,0 +1,137 @@
+/* onest-100 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 100;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-100.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-200 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-300 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-regular - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-500 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-600 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-700 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-800 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* onest-900 - cyrillic_cyrillic-ext_latin_latin-ext_math_symbols */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Onest';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/onest-v11-cyrillic_cyrillic-ext_latin_latin-ext_math_symbols-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* brygada-1918-regular - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* brygada-1918-italic - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* brygada-1918-500 - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* brygada-1918-500italic - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: italic;
+  font-weight: 500;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-500italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* brygada-1918-600 - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* brygada-1918-600italic - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: italic;
+  font-weight: 600;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-600italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* brygada-1918-700 - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* brygada-1918-700italic - cyrillic_cyrillic-ext_greek_latin_latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Brygada 1918';
+  font-style: italic;
+  font-weight: 700;
+  src: url('../fonts/brygada-1918-v27-cyrillic_cyrillic-ext_greek_latin_latin-ext-700italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}

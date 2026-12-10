@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Булатов Дмитрий Владимирович">
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/fonts.css">
+    <link rel="stylesheet" href="assets/css/history.css">
+    <script src="assets/js/history.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="shortcut icon" href="assets/images/logo.png">
+    <title>Нижегородская стрелка</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__container container">
+            <a class="header__logo" href="index.html">
+                <img src="assets/images/logo.png" alt="Логотип сайта">
+                <div>
+                    <span>Стрелка времени</span>
+                </div>
+            </a>
+            <details class="menu">
+
+                <summary class="menu-button" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </summary>
+
+                <nav class="navigation">
+                    <a href="index.html">Главная</a>
+                    <a href="history.html" class="active">История</a>
+                    <a href="person.html">Архитекторы</a>
+                    <a href="gallery.html">Галерея</a>
+                    <a href="about.html">О проекте</a>
+                </nav>
+
+            </details>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>История стрелки</h1>
+                <p>На этой странице вы сможете подробнее ознакомиться с ключевыми сведениями
+                    об истории и архитектуре этого места.
+                </p>
+            </div>
+        </section>
+        <section>
+            <div class="container">
+                <nav class="sections">
+                    <a href="#origin">Появление Стрелки</a>
+                    <a href="#xix">Конец XIX века</a>
+                    <a href="#xx">XX век</a>
+                    <a href="#today">Современная Стрелка</a>
+                    <a href="#cathedral">Новоярмарочный собор</a>
+                    <a href="#timeline">Основные даты</a>
+                    <a href="#quiz">Проверь себя</a>
+                </nav>
+            </div>
+        </section>
+
+        <figure class="container">
+            <img src="assets/images/strelka-nizhny-novgorod.jpg" alt="Вид на Нижегородскую Стрелку">
+            <figcaption>
+                Нижегородская Стрелка — место слияния Волги и Оки
+            </figcaption>
+        </figure>
+
+        <article class="container">
+            <h2 id="origin">Как появилась Нижегородская Стрелка</h2>
+            <p>
+                Благодаря удобному расположению у слияния двух рек
+                Стрелка с давних времён использовалась для торговли
+                и перевозки различных товаров. Здесь располагались
+                пристани, к которым прибывали торговые суда.
+            </p>
+            <p>
+                В <time datetime="1817">1817 году</time> сюда была
+                перенесена знаменитая Макарьевская ярмарка.
+                Она стала одним из крупнейших торговых центров
+                Российской империи. На ярмарку приезжали купцы
+                из разных регионов страны и из-за границы.
+            </p>
+            <figure>
+                <img src="assets/images/nizhegorodskaja-jarmarka.jpg"
+                    alt="Историческое изображение Нижегородской ярмарки">
+                <figcaption>
+                    Нижегородская ярмарка в XIX веке
+                </figcaption>
+            </figure>
+            <p>
+                Развитие ярмарки привело к строительству торговых
+                зданий, складов, пристаней и храмов. Постепенно
+                территория Стрелки стала важной частью городской
+                жизни и приобрела свой архитектурный облик.
+            </p>
+        </article>
+
+        <article class="container">
+            <h2 id="xix">Стрелка в конце XIX века</h2>
+            <p>
+                Важным событием в истории территории стала
+                Всероссийская промышленная и художественная выставка
+                <time datetime="1896">1896 года</time>.
+                Она проходила в Нижнем Новгороде и демонстрировала
+                достижения промышленности, науки и техники.
+            </p>
+            <p>
+                Для выставки были построены многочисленные павильоны.
+                Одним из наиболее интересных сооружений стал большой
+                выставочный павильон с металлическими конструкциями.
+                Позднее эти конструкции использовались на Стрелке
+                в качестве складских помещений.
+            </p>
+            <figure>
+                <img src="assets/images/vystavka-1896-bashnya-shukhova.jpg" alt="Всероссийская выставка 1896 года">
+                <figcaption>
+                    Всероссийская промышленная и художественная выставка
+                </figcaption>
+            </figure>
+        </article>
+
+        <article class="container">
+            <h2 id="xx">Стрелка в XX веке</h2>
+            <p>
+                В XX веке назначение территории постепенно изменилось.
+                Вместо крупного торгового пространства здесь стал
+                развиваться грузовой порт. Пристани и складские
+                помещения продолжали использоваться для перевозки
+                и хранения различных грузов.
+            </p>
+            <p>
+                Металлические конструкции бывших выставочных павильонов
+                получили новую функцию и стали частью портовых складов.
+                Так исторические сооружения продолжили существовать,
+                хотя их первоначальное назначение изменилось.
+            </p>
+            <figure>
+                <img src="assets/images/strelka-nizhny-novgorod-port.jpg" alt="Грузовой порт на Стрелке">
+                <figcaption>
+                    Стрелка в период работы грузового порта
+                </figcaption>
+            </figure>
+        </article>
+
+        <article class="container">
+            <h2 id="today">Современная Стрелка</h2>
+            <p>
+                В XXI веке территория Стрелки начала постепенно
+                возвращаться к городской жизни. Исторические
+                сооружения получили новое назначение, а само
+                пространство стало благоустраиваться.
+            </p>
+            <p>
+                Особое внимание привлекли металлические пакгаузы —
+                бывшие складские конструкции, которые были
+                приспособлены для культурных мероприятий.
+                Сегодня они используются как выставочное
+                пространство и концертная площадка.
+            </p>
+            <p>
+                Стрелка стала одним из узнаваемых общественных
+                пространств Нижнего Новгорода, сохранив при этом
+                связь со своим историческим прошлым.
+            </p>
+            <figure>
+                <img src="assets/images/General_plan.jpg" alt="Современная Нижегородская Стрелка">
+                <figcaption>
+                    Современный вид Нижегородской Стрелки
+                </figcaption>
+            </figure>
+        </article>
+        <hr>
+        <div class="container">
+            <h1 id="cathedral">История Новоярмарочного собора</h1>
+            <p>
+                Одним из главных архитектурных символов Стрелки является
+                собор Александра Невского, также известный как
+                Новоярмарочный собор. Его история тесно связана
+                с развитием Нижегородской ярмарки и историей города.
+            </p>
+        </div>
+        <figure class="container">
+            <img src="assets/images/cathedral_night.jpg" alt="Новоярмарочный собор Александра Невского">
+            <figcaption>
+                Собор Александра Невского
+            </figcaption>
+        </figure>
+        <article class="container">
+            <h2>Причины строительства собора</h2>
+            <p>
+                В середине XIX века Нижегородская ярмарка активно
+                развивалась. Количество посетителей увеличивалось,
+                и существовавшего Староярмарочного собора уже
+                не хватало для всех желающих.
+            </p>
+            <p>
+                В <time datetime="1856">1856 году</time> было принято
+                решение о строительстве второго ярмарочного храма.
+                Его планировали посвятить святому благоверному
+                князю Александру Невскому. Это решение было связано
+                с посещением Нижегородской ярмарки императором
+                Александром II.
+            </p>
+        </article>
+        <article class="container">
+            <h2>Строительство собора</h2>
+            <p>
+                Проект собора был разработан архитекторами
+                Львом Владимировичем Далем и Робертом Яковлевичем
+                Килевейном. Строительство началось в
+                <time datetime="1867">1867 году</time>,
+                а в следующем году состоялась закладка первого камня.
+            </p>
+            <p>
+                Работы продолжались много лет. В строительстве
+                участвовали местные купцы, которые помогали
+                финансами и строительными материалами.
+                Архитекторы следили за ходом работ и принимали
+                участие в создании будущего облика храма.
+            </p>
+            <figure>
+                <img src="assets/images/strelka-nn-polovodye-sobor.jpg"
+                    alt="Историческая фотография собора во время весеннего половодья">
+                <figcaption>
+                    Собор во время весеннего половодья
+                </figcaption>
+            </figure>
+            <p>
+                <time datetime="1881">20 июля 1881 года</time>
+                собор был торжественно освящён в присутствии
+                императора Александра III и членов императорской семьи.
+            </p>
+        </article>
+        <article class="container">
+            <h2>Архитектурные особенности</h2>
+            <p>
+                Собор выполнен в русском архитектурном стиле.
+                Его внешний облик отличается пятью шатрами,
+                крупным центральным объёмом и выразительными
+                декоративными элементами.
+            </p>
+            <p>
+                Высота здания составляет около 87 метров.
+                Благодаря этому собор хорошо заметен с разных
+                частей города и является важной архитектурной
+                доминантой Нижегородской Стрелки.
+            </p>
+            <figure>
+                <img src="assets/images/sobor-nevskogo-nn-fasad-detali.jpg"
+                    alt="Архитектурные детали Новоярмарочного собора">
+                <figcaption>
+                    Архитектурные особенности собора
+                </figcaption>
+            </figure>
+        </article>
+        <article class="container">
+            <h2>Собор в XX и XXI веках</h2>
+            <p>
+                В 1930-х годах собор был закрыт. В советский период
+                его помещения использовались для хозяйственных нужд,
+                в том числе в качестве склада.
+            </p>
+            <p>
+                В <time datetime="1991">1991 году</time> храм
+                был возвращён верующим. После этого начались
+                восстановительные работы, направленные на возвращение
+                исторического облика здания и его внутреннего убранства.
+            </p>
+            <p>
+                Сегодня собор является действующим храмом,
+                кафедральным собором Нижегородской епархии
+                и одним из наиболее известных памятников
+                архитектуры города.
+            </p>
+            <figure>
+                <img src="assets/images/hero-background-img.jpg" alt="Современный вид Новоярмарочного собора">
+                <figcaption>
+                    Новоярмарочный собор в наши дни
+                </figcaption>
+            </figure>
+        </article>
+        <section id="audio-section" class="container audio-section">
+            <h2>Атмосфера Стрелки: колокольный звон </h2>
+            <div>
+                <audio controls src="assets/music/533869_5828667.mp3">Ваш браузер не поддерживает воспроизведение
+                    аудио.</audio>
+            </div>
+        </section>
+        <section class="container" id="timeline">
+            <h2>Ключевые даты и события</h2>
+            <table class="timeline-table">
+                <thead>
+                    <tr>
+                        <th>Год</th>
+                        <th>Историческое событие</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1817 год</td>
+                        <td>Перенос Нижегородской ярмарки на Стрелку.</td>
+                    </tr>
+                    <tr>
+                        <td>1856 год</td>
+                        <td>Решение о строительстве второго ярмарочного собора.</td>
+                    </tr>
+                    <tr>
+                        <td>1867 год</td>
+                        <td>Начало строительства собора.</td>
+                    </tr>
+                    <tr>
+                        <td>1881 год</td>
+                        <td>Торжественное освящение собора.</td>
+                    </tr>
+                    <tr>
+                        <td>1896 год</td>
+                        <td>Всероссийская промышленная и художественная выставка.</td>
+                    </tr>
+                    <tr>
+                        <td>1991 год</td>
+                        <td>Возвращение собора верующим.</td>
+                    </tr>
+                    <tr>
+                        <td>2021 год</td>
+                        <td>Новое общественное пространство Стрелки стало доступно горожанам.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="container" id="quiz">
+            <h2>Проверь себя: пройди небольшой тест на знание истории стрелки</h2>
+            <div class="quiz-box">
+                <div class="question">
+                    <p><strong>1. В каком году Нижегородская ярмарка была перенесена на Стрелку?</strong></p>
+                    <label><input type="radio" name="q1" value="1"> 1817 год</label><br>
+                    <label><input type="radio" name="q1" value="0"> 1856 год</label><br>
+                    <label><input type="radio" name="q1" value="0"> 1896 год</label>
+                </div>
+                <div class="question">
+                    <p><strong>2. Какие две реки сливаются у нижегородской Стрелки?</strong></p>
+                    <label><input type="radio" name="q2" value="0"> Волга и Кама</label><br>
+                    <label><input type="radio" name="q2" value="1"> Волга и Ока</label><br>
+                    <label><input type="radio" name="q2" value="0"> Ока и Клязьма</label>
+                </div>
+                <div class="question">
+                    <p><strong>3. В каком году освятили собор Александра Невского?</strong></p>
+                    <label><input type="radio" name="q3" value="0"> 1867 год</label><br>
+                    <label><input type="radio" name="q3" value="1"> 1881 год</label><br>
+                    <label><input type="radio" name="q3" value="0"> 1991 год</label>
+                </div>
+                <div class="question">
+                    <p><strong>4. Какое событие прошло в Нижнем Новгороде в 1896 году?</strong></p>
+                    <label><input type="radio" name="q4" value="0"> Открытие нового пространства Стрелки</label><br>
+                    <label><input type="radio" name="q4" value="0"> Строительство ярмарки</label><br>
+                    <label><input type="radio" name="q4" value="1"> Всероссийская выставка</label>
+                </div>
+                <div class="question">
+                    <p><strong>5. В каком году новое общественное пространство Стрелки стало доступно
+                            горожанам?</strong></p>
+                    <label><input type="radio" name="q5" value="1"> 1991 год</label><br>
+                    <label><input type="radio" name="q5" value="0"> 2018 год</label><br>
+                    <label><input type="radio" name="q5" value="0"> 2021 год</label>
+                </div>
+
+                <button id="check-quiz-btn" class="quiz-btn">Проверить ответы</button>
+                <p id="quiz-result" class="quiz-result"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer__logo">
+                        <img src="assets/images/logo.png" alt="Логотип сайта">
+                        <div>
+                            <span>Стрелка времени</span>
+                        </div>
+                    </div>
+                    <p>Учебный проект, посвященный истории
+                        мыса Стрелки, Новоярмарочному собору Александра Невского и выдающимся
+                        архитекторам Нижнего Новгорода.</p>
+                </div>
+
+                <nav>
+                    <h4>Разделы</h4>
+                    <ul>
+                        <li><a href="history.html">История</a></li>
+                        <li><a href="persons.html">Архитекторы</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="about.html">О проекте</a></li>
+                    </ul>
+                </nav>
+
+                <div>
+                    <h4>Контакты</h4>
+                    <p>ФИО: Булатов Дмитрий Владимирович <br>
+                        Группа: 26-ИСТ-2
+                    </p>
+                    <p>Почта: <a href="mailto:blatovd@list.ru">blatovd@list.ru</a></p>
+                    <p>Телефон: <a href="tel:+79867574873">+79867574873</a></p>
+                    <p>Tg: <a href="https://t.me/modellabOFF">@modellabOFF</a></p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <span>© 2026 Modellab. All Rights Reserved</span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

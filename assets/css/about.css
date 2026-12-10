@@ -1,0 +1,228 @@
+.hero {
+    padding: 82px 0 68px;
+    background: #e9dfcc;
+}
+
+.hero h1 {
+    font-family: 'Brygada 1918', serif;
+    font-size: 75px;
+    margin-bottom: 30px;
+    font-weight: 900;
+}
+
+.hero p {
+    font-family: 'Onest', sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+    max-width: 900px;
+}
+
+.concept {
+    padding: 60px 0;
+    color: #2c241e;
+}
+
+.concept h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+    font-family: 'Brygada 1918', serif;
+}
+
+.concept h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.concept_purpos p {
+    font-size: 18px;
+    max-width: 750px;
+    margin-bottom: 40px;
+    padding-left: 16px;
+    border-left: 3px solid #7c5638
+}
+
+.concept_stages ul {
+    list-style: none;
+    margin: 0 0 40px 0;
+    display: grid;
+    grid-template-columns: repeat(3,  1fr);
+    gap: 20px;
+}
+
+.concept_stages li {
+    background-color: #f9f6f2;
+    border: 1px solid #d6cbbd;
+    border-radius: 12px;
+    padding: 24px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.concept_stages h4 {
+    font-size: 18px;
+    margin: 0 0 10px 0;
+}
+
+.concept_stages p {
+    color: #70695D;
+    font-size: 15px;
+}
+
+.concept_tech span {
+    background-color: #f9f6f2;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid #dfd5c7;
+}
+
+.tech_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.proejct-author {
+    padding: 40px 0 68px;
+}
+
+.proejct-author h2 {
+    font-family: 'Brygada 1918', serif;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-author {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    background-color: #faf7f2;
+    gap: 32px;
+    align-items: center;
+    border: 1px solid #d6cbbd;
+    border-radius: 40px;
+    padding: 20px;
+}
+
+.author-info p {
+    color: #70695D;
+}
+
+.author-info p:last-of-type {
+    margin-bottom: 18px;
+}
+
+.author-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #d6cbbd;
+    overflow: hidden;
+}
+
+.author-photo img {
+    width: 100%;
+    height: 100%;
+}
+
+.author-info h3 {
+    font-family: 'Onest', sans-serif;
+    font-size: 32px;
+}
+
+.author-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 24px;
+    padding-top: 12px;
+    border-top: 1px solid #d6cbbd;
+    margin-bottom: 18px;
+}
+
+.author-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.author-link a {
+    color: #292820;
+    background-color: #F2EADB;
+    border: 1px solid #d6cbbd;
+    border-radius: 6px;
+    padding: 7px 14px;
+}
+
+.author-link a:hover {
+    background: #5e3628;
+    transition: all 0.2s ease;
+    color:aliceblue;
+}
+
+.feedback {
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    background-color: #faf7f2;
+    border: 1px solid #d6cbbd;
+    border-radius: 40px;
+    padding: 36px;
+    margin-bottom: 100px;
+}
+
+.feedback h2 {
+    font-family: 'Brygada 1918', serif;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+form div {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 11px 14px;
+    color: #2d261e;
+    background-color: #f3ede2;
+    border: 1px solid #d6cbbd;
+    border-radius: 6px;
+    outline: none;
+}
+
+select {
+    width: 100%;
+    padding: 11px 14px;
+    color: #2d261e;
+    background-color: #f3ede2;
+    border: 1px solid #d6cbbd;
+    border-radius: 6px;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 110px;
+
+    width: 100%;
+    padding: 11px 14px;
+    color: #2d261e;
+    background-color: #f3ede2;
+    border: 1px solid #d6cbbd;
+    border-radius: 6px;
+    outline: none;
+}
+
+.feedback button {
+    padding: 13px 24px;
+    background-color: #7a4938;
+    color: #ffffff;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.feedback button:hover {
+    background-color: #5e3628;
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+}

@@ -1,0 +1,201 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.sections a {
+    color: #292820;
+    background-color: #faf7f2;
+    padding: 7px 14px;
+    border: 1px solid #d6cbbd;
+    border-radius: 6px;
+}
+
+.sections a:hover {
+    background: #5e3628;
+    color: aliceblue;
+    transition: all 0.2s ease;
+}
+
+.hero {
+    padding: 82px 0;
+    background: #e9dfcc;
+}
+
+.hero h1 {
+    font-family: 'Brygada 1918', serif;
+    font-size: 75px;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    font-family: 'Onest', sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.02em;
+    max-width: 600px;
+}
+
+main h2 {
+    margin: 0 0 16px;
+    font-family: 'Brygada 1918', serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+main article,
+main section {
+    margin-bottom: 56px;
+}
+
+main article p,
+main section p {
+    max-width: 750px;
+    margin: 0 0 18px;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+main article>p:first-of-type {
+    padding-left: 16px;
+    border-left: 3px solid #7c5638;
+}
+
+main time {
+    color: #7a4938;
+    font-weight: 600;
+}
+
+main figure {
+    margin: 28px 0;
+}
+
+main figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 220px;
+    max-height: 560px;
+    object-fit: cover;
+    color: #70695D;
+    background-color: #f3ede2;
+    border: 1px solid #d6cbbd;
+    border-radius: 12px;
+}
+
+main figcaption {
+    margin-top: 10px;
+    color: #70695D;
+    font-size: 15px;
+}
+
+main hr {
+    width: 80px;
+    height: 3px;
+    margin: 64px auto;
+    border: none;
+    background-color: #7c5638;
+}
+
+.audio-section div {
+  background-color: #FFF8EA;
+  border: 2px solid #E9DFCC;
+  border-radius: 20px;
+  padding: 20px 20px;
+  margin-top: 24px;
+}
+
+.audio-section h2 {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.audio-section audio {
+  width: 100%;
+}
+
+
+.timeline-table {
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 12px;
+    background-color: #FFF8EA;
+    overflow: hidden;
+    margin-top: 24px;
+}
+
+.timeline-table thead {
+    background-color: #783F3B;
+    color: #FFF8EA;
+    font-weight: 600;
+}
+
+.timeline-table td:first-child {
+    font-weight: bold;
+    color: #783F3B;
+    width: 140px;
+    white-space: nowrap;
+}
+
+.timeline-table th,
+.timeline-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #E9DFCC; ;
+}
+
+.timeline-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.quiz-box {
+  background-color: #FFF8EA;
+  border: 2px solid #E9DFCC;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.question {
+    margin-bottom: 20px;
+}
+
+.question p {
+    margin-bottom: 8px;
+}
+
+.question label {
+  cursor: pointer;
+  line-height: 1.6;
+}
+
+.question-item {
+  margin-bottom: 20px;
+}
+
+.question-item p {
+  margin-bottom: 8px;
+}
+
+.question-item label {
+  cursor: pointer;
+  line-height: 1.6;
+}
+
+.quiz-btn {
+  padding: 12px 24px;
+  background-color: #783F3B;
+  color: #FFF8EA;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.quiz-result {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #783F3B;
+}
